@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ambedkar Nursery and Park </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar-inner">
+            <a class="brand" href="#home"> Ambedkar Nursery and Park</a>
+                <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#plants">Plants</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+        </div>
+    </header>
+
+
+
+    <main>
+
+        <!-- Home -->
+         <section class="intro" id="home">
+            <div class="intro-inner">
+                <h1>Grow something green</h1>
+                <p>Plants, saplings and pots for your home and garden , breathe fresh air every day.</p>
+                <a class="button" href="#plants">Explore Plants</a>
+                <a class="button" href="#contact">Visit Us</a>
+            </div>
+         </section>
+
+
+
+         <!-- Plants -->
+         <section class="plants" id="plants">
+                <h2>Our Plants</h2>
+                <p>We have a wide variety of plants and saplings for your home and garden. From indoor plants to outdoor plants, we have it all.</p>
+                <div class="filter-bar">
+                    <button class="filter-button active" data-filter="all">All</button>
+                    <button class="filter-button" data-filter="indoor">Indoor</button>
+                    <button class="filter-button" data-filter="flowering">Flowering</button>
+                    <button class="filter-button" data-filter="shrubs">Shrubs</button>
+                    <button class="filter-button" data-filter="pots">Pots</button>
+                </div>
+                <div class="plant-grid">
+                    <article class="card" data-category="indoor">
+                        <img src="images/IMAGES/Money Plant.jpg" alt="Money Plant">
+                        <div class="card-body">
+                            <h3>Money Plant</h3>
+                            <p>A popular indoor plant which grows in low light conditions.</p>
+                        </div>
+                    </article>
+                    <article class="card" data-category="indoor">
+                        <img src="images/IMAGES/F 12.jpg" alt="Snake Plant">
+                        <div class="card-body">
+                            <h3>Snake Plant</h3>
+                            <p>An easy-to-care-for plant that can thrive in low light and irregular watering.</p>
+                        </div>
+                    </article>
+                    <article class="card" data-category="flowering">
+                        <img src="images/IMAGES/F15.jpg" alt="Rose Plant">
+                        <div class="card-body">
+                            <h3>Rose Plant</h3>
+                            <p>A beautiful flowering plant that thrives in sunny environments.</p>
+                        </div>
+                    </article>
+                    <article class="card" data-category="flowering">
+                        <img src="images/IMAGES/F13.jpg" alt="Chrysanthemum Plant">
+                        <div class="card-body">
+                            <h3>Chrysanthemum Plant</h3>
+                            <p>A beautiful flowering plant that thrives in sunny conditions.</p>
+                        </div>
+                    </article>
+                    <article class="card" data-category="shrubs">
+                        <img src="images/IMAGES/f2.jpg" alt="A red Hibiscus">
+                        <div class="card-body">
+                            <h3>A red Hibiscus</h3>
+                            <p>A vibrant shrub that thrives in warm, sunny environments.</p>
+                        </div>
+                    </article>
+                    <article class="card" data-category="pots">
+                        <img src="images/IMAGES/POTS.jpg" alt="Pots for flowers">
+                        <div class="card-body">
+                            <h3>Pots for flowers</h3>
+                            <p>Beautiful pots perfect for growing a variety of flowering plants.</p>
+                        </div>
+                    </article>
+                </div>
+             </section>
+
+        <!-- About -->
+        <section class="about" id="about">
+            <div class="about-us">
+            <h2>About Us</h2>
+            <p>Ambedkar Nursery and Park is a family-owned business that has been providing high-quality plants and gardening supplies for over 20 years. Our mission is to help people create beautiful and sustainable gardens that enhance their homes and communities.</p>
+            <p>We are committed to providing our customers with the best possible service and products. Our knowledgeable staff is always available to answer questions and provide advice on plant care and gardening techniques.</p>
+            <p>We believe that gardening is not just a hobby, but a way of life. It brings people closer to nature, promotes mental and physical well-being, and fosters a sense of community. We are proud to be a part of this movement and to help our customers create their own green spaces.</p>
+            <p>Thank you for choosing Ambedkar Nursery and Park. We look forward to helping you grow something green!</p>   
+            
+            <h3 class="about-list-title"> What you can find here</h3>
+            <ul>
+                <li>Indoor and outdoor plants</li>
+                <li>Flowering plants and shrubs</li>
+                <li>Gardening supplies and tools</li>
+                <li>Expert advice on plant care and gardening techniques</li>
+                <li>A Park where you can enjoy the beauty of nature and relax with your family and friends</li>
+            </ul>
+            <h4 class="about-list-title">Photo Gallery</h4>
+            <div class="slider" id="slider">
+    <div class="slides">
+        <div class="slide active">
+            <img src="images/IMAGES/nursery.jpg" alt="The nursery with rows of plants">
+            <img src="images/IMAGES/AMBB.jpg" alt="Inside Ambedkar Nursery and Park">
+            <img src="images/IMAGES/PLANT.jpg" alt="Plants at the nursery">
+            <img src="images/IMAGES/f6.jpg" alt="Plants on display">
+            <img src="images/IMAGES/F1.jpg" alt="FLOWER">
+            <img src="images/IMAGES/F14.jpg" alt="Flowering shrub">
+            <img src="images/IMAGES/f7.jpg" alt="FLOWER">
+            <img src="images/IMAGES/f9.jpg" alt="flower">
+        </div>
+        <div class="slide">
+            <img src="images/IMAGES/f5.jpg" alt="Red hibiscus flower">
+            <img src="images/IMAGES/F11.jpg" alt="Hibiscus flowers">
+            <img src="images/IMAGES/f3.jpg" alt="Walking path in the park">
+            <img src="images/IMAGES/F16.jpg" alt="Young plants and saplings">
+            <img src="images/IMAGES/PLANTSS.jpg" alt="Garden with many plants">
+            <img src="images/IMAGES/PLANT.jpg" alt="Potted plants">
+            <img src="images/IMAGES/F17.jpg" alt="a beautiful flower">
+            <img src="images/IMAGES/F15.jpg" alt="a beautiful flower">
+            <img src="images/IMAGES/f8.jpg" alt=" a beautiful flower">
+            <img src="images/IMAGES/f4.jpg" alt=" a beautiful flower">
+            <img src="images/IMAGES/F13.jpg" alt="a beautiful flower">
+            <img src="images/IMAGES/Flowerr.jpg" alt=" a beautiful flower">
+
+            
+
+        </div>
+    </div>
+    <div class="slider-controls">
+        <button type="button" class="slide-arrow" id="slide-prev" aria-label="Previous photos">‹</button>
+        <p class="slide-count" id="slide-count">1 / 2</p>
+        <button type="button" class="slide-arrow" id="slide-next" aria-label="Next photos">›</button>
+    </div>
+</div>
+</div> <!-- closes .about-us -->
+            
+        </section>  
+
+
+        <!-- Contact -->
+        <section class="contact" id="contact">
+    <div class="two-column">
+
+        <div>
+            <h2>Contact Us</h2>
+            <p>We would love to hear from you! Contact us for any inquiries, feedback, or to schedule a visit to our nursery and park.</p>
+            <p><strong>Address:</strong> Ambedkar Nursery and Park, Main Road,Patna,Bihar, 801503</p>
+            <p><strong>Phone:</strong> <a href="tel:+919153982660">+91 9153982660</a></p>
+            <p><strong>Email:</strong> <a href="mailto:ambedkarnursery@gmail.com">ambedkarnursery@gmail.com</a></p>
+        </div>
+
+        <div>
+            <h2>Opening Hours</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Day</th>
+                            <th>Opening Hours</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Monday - Saturday</td>
+                            <td>6:30 AM - 6:00 PM</td>
+                        </tr>
+                        <tr>
+                            <td>Sunday</td>
+                            <td>5:00 AM - 4:00 PM</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="map-box" id="map-box">
+    <button type="button" class="map-expand" id="map-expand" aria-expanded="false">Expand map</button>
+    <button type="button" class="map-close" id="map-close" aria-label="Close map" hidden>✕</button>
+    <iframe
+        title="Map showing Ambedkar Nursery and Park"
+        src="https://www.google.com/maps?q=25.6289122,85.0414756&z=17&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        allowfullscreen></iframe>
+</div>
+            <p class="map-link"><a href="https://www.google.com/maps/place/Ambedkar+Nursery+And+Park/@25.6289122,85.0414756,17z/data=!3m1!4b1!4m6!3m5!1s0x39ed568a55e3f605:0x4e3507a751d6ad69!8m2!3d25.6289122!4d85.0414756!16s%2Fg%2F11g69yyhyn?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener">View on Google Maps</a></p>
+        </div>
+
+    </div>
+</section>
+  </main>
+
+
+    <a class="button sticky-call" href="https://wa.me/919153982660?text=Hi%2C%20I%20want%20to%20know%20about%20your%20plants" target="_blank" rel="noopener">Chat on WhatsApp</a>
+
+<footer class="footer">
+    <div class="footer-inner">
+        <div class="footer-col">
+            <h3>Ambedkar Nursery and Park</h3>
+            <p>Plants, saplings, pots and a green park for the whole family.</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Quick links</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#plants">Plants</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact</h3>
+            <p><a href="tel:+919153982660">+91 9153982660</a></p>
+            <p><a href="https://wa.me/919153982660" target="_blank" rel="noopener">WhatsApp</a></p>
+            <p><a href="mailto:ambedkarnursery@gmail.com">ambedkarnursery@gmail.com</a></p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Open daily</h3>
+            <p>Mon – Sat: 6:30 AM – 6 PM</p>
+            <p>Sunday: 5 AM – 4 PM</p>
+        </div>
+    </div>
+    <p class="footer-bottom">&copy; 2026 Ambedkar Nursery and Park. All rights reserved.</p>
+</footer>
+
+
+    <script src="script.js"></script>
+
+
+
+
+       
+        
+    
+</body>  
+</html>
+
